@@ -747,7 +747,7 @@ code {
 
 .link-item.highlight:hover {
   background: var(--accent-primary);
-  color: #ffffff;
+  color: var(--btn-primary-text);
 }
 
 .project-content {
@@ -798,6 +798,19 @@ code {
 
 .bullet-list li strong {
   color: var(--text-primary);
+}
+
+.bullet-list li a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-hover);
+  transition: text-decoration-color var(--transition), opacity var(--transition);
+}
+
+.bullet-list li a:hover {
+  text-decoration-color: var(--accent-primary);
+  opacity: 0.85;
 }
 
 /* --- TECHNICAL SKILLS GRID --- */

@@ -19,18 +19,27 @@ Hey, welcome! 👋 Explore the real-time AI systems, autonomous agents, and live
 
 ## 🚀 Featured Projects
 
-### 1. Agentic Support Copilot — Enterprise RAG & Distributed AI System
-- **Tech Stack:** Python, FastAPI, LangGraph, Qdrant Vector DB, Redis, Cohere Rerank, Docker, AWS EC2, React, TypeScript
+### 1. Agentic Support Copilot — Self-Correcting RAG & Semantic Cache System
+- **Tech Stack:** Python, FastAPI, LangGraph, Qdrant, Redis, PostgreSQL 16, Cohere / FlashRank, Docker, AWS EC2, React
 - **Live Demo:** [https://supportcopilot.me](https://supportcopilot.me)
 - **GitHub:** [Vineetiitg/Agentic-Support-Copilot](https://github.com/Vineetiitg/Agentic-Support-Copilot)
-- **Highlights:** Sub-100ms semantic caching, Reciprocal Rank Fusion (RRF), sub-query decomposition elevating Context Recall to 100% (1.00), and self-correcting reflection loops with zero hallucinations.
+- **Highlights:** Hybrid Dense+Sparse RAG with RRF (100% Source Hit Rate, 97.7% Context Recall, 89.8% Faithfulness), dual-tier Redis + Cross-Encoder semantic cache, LLM-as-a-Judge reflection loops, and 3-tier guardrails across a 7-container AWS EC2 deployment.
 
-### 2. SafeChat — Real-Time Multilingual Toxic Chat Moderation System
-- **Tech Stack:** PyTorch, Hugging Face, LoRA / PEFT, FastAPI, Gemini 2.5, Docker, WebSockets, AWS EC2
+### 2. FlashServe-Lite — Paged KV Cache & Continuous Batching LLM Engine
+- **Tech Stack:** PyTorch (CUDA), FastAPI, bitsandbytes, SSE, React 18, Prometheus, Docker
+- **GitHub:** [Vineetiitg/flashserve-lite](https://github.com/Vineetiitg/flashserve-lite)
+- **Highlights:** Virtual-memory `PagedKVCache` with greedy token-for-token parity, iteration-level `ContinuousBatchingScheduler` (6.33x throughput speedup at N=4), INT4/INT8 quantization benchmarks (up to 61.6% peak VRAM reduction), and `SpeculativeDecoder`.
+
+### 3. SafeChat — Multilingual Toxic Chat Moderation & Detoxification System
+- **Tech Stack:** PyTorch, Hing-RoBERTa (LoRA), FastAPI, Gemini 2.5, WebSockets, PostgreSQL, MongoDB, Redis, AWS EC2
 - **Live Demo:** [https://safechat.supportcopilot.me](https://safechat.supportcopilot.me)
 - **Hugging Face Model:** [vineet88/hingbert-toxicity-finetuned](https://huggingface.co/vineet88/hingbert-toxicity-finetuned)
-- **GitHub:** [Vineetiitg/Real-time-Toxic-Chat-Moderation-System](https://github.com/Vineetiitg/Real-time-Toxic-Chat-Moderation-System)
-- **Highlights:** Sub-50ms fine-tuned HingBERT multi-label toxicity classification (94.2% Hinglish accuracy) paired with streaming intent-preserving polite alternative rewrites via WebSockets.
+- **GitHub:** [Vineetiitg/Safechat](https://github.com/Vineetiitg/Safechat)
+- **Highlights:** Fine-tuned Hing-RoBERTa (7.95ms GPU forward pass, 0.9451 ROC-AUC, 0.7154 Macro F1 on 37.2k samples) paired with Gemini 2.5 Flash escalation and script-preserving WebSocket detoxification.
+
+### 4. Open Source Contributions
+- **Google DeepMind (`google-deepmind/gbench`):** [PR #20 (Merged)](https://github.com/google-deepmind/gbench/pull/20) — 3-stage task coverage tracking & macro win-rate breakdowns for `gdpval`.
+- **CVXPY (`cvxpy/cvxpy`):** [PR #3646 (Merged)](https://github.com/cvxpy/cvxpy/pull/3646) — Fixed Uno NLP solver infeasible status mapping.
 
 ---
 
